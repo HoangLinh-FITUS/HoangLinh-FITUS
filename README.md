@@ -4,6 +4,7 @@
 I am a Fullstack Engineer passionate about building intelligent applications powered by **NLP** and **Machine Learning**, with a strong focus on scalable architecture, clean system design, and real-world impact.
 
 Beyond my core engineering work, I have a practical interest in **Windows system internals**, which has allowed me to successfully handle fundamental **data recovery** tasks. I also maintain a solid functional knowledge of **Database Security** and **Data Encryption** to ensure basic information protection and system integrity.
+
 ---
 
 ## 🛠 Languages
